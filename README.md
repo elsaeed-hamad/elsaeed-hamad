@@ -3,5 +3,5 @@
 Software Developer · AI & Cybersecurity
 
 - Website: [elsaeed.pages.dev](https://elsaeed.pages.dev)
-- LinkedIn: [el-said-helmy-hmd](https://www.linkedin.com/in/el-said-helmy-hmd-087257455)
+- LinkedIn: [elsaeed-helmy-hamad](https://www.linkedin.com/in/elsaeed-helmy-hamad-087257455)
 - GitHub: [github.com/elsaeed-hamad](https://github.com/elsaeed-hamad)
