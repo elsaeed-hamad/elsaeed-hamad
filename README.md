@@ -1,4 +1,4 @@
-# Elsaeed Helmy Hamad · السعيد حلمى حمد
+# El Said Helmy Hmd · السعيد حلمى حمد
 
 Software Developer · AI & Cybersecurity
 
