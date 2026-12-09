@@ -6,10 +6,10 @@ Nursing student at Damanhur University · building web apps and AI tools
 
 ## Links
 
-- [Website](https://elsaeed.pages.dev)
-- [LinkedIn](https://www.linkedin.com/in/elsaeed-helmy-hamad-087257455/)
-- [Instagram](https://www.instagram.com/said.hmd.official)
-- [Facebook](https://www.facebook.com/share/1TWz4kwEdP/)
+- Website: [elsaeed.pages.dev](https://elsaeed.pages.dev)
+- LinkedIn: [elsaeed-helmy-hamad](https://www.linkedin.com/in/elsaeed-helmy-hamad-087257455/)
+- Instagram: [@said.hmd.official](https://www.instagram.com/said.hmd.official)
+- Facebook: [profile](https://www.facebook.com/share/1TWz4kwEdP/)
 
 ## Projects
 
