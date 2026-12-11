@@ -1,5 +1,7 @@
 ### Elsaeed Helmy Hamad
 
+**السعيد حلمي حمد**
+
 Nursing student in Egypt, building small web apps for students in my spare time.
 
 **What I am building**
@@ -10,3 +12,4 @@ Nursing student in Egypt, building small web apps for students in my spare time.
 Everything runs on Cloudflare Pages, built for a phone first, and password-gated where the content is not public.
 
 Projects: elsaeed.pages.dev
+LinkedIn: https://www.linkedin.com/in/elsaeed-helmy-hamad-087257455/
